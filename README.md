@@ -11,8 +11,8 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Build | Source build (see README) |
 | Current version | `0.25.0` |
 | Registry publication | not published |
-| Publication status | source-only; source tag fortran/v0.25.0 |
-| Canonical source tag | `fortran/v0.25.0` (staged, not created) |
+| Publication status | source-only; source tag fortran/v0.25.0 pushed; Source Release published |
+| Canonical source tag | [`fortran/v0.25.0`](https://github.com/axisvela/praxo-core/tree/fortran/v0.25.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/fortran/ |

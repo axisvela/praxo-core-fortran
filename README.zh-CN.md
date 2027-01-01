@@ -13,8 +13,8 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 构建 | Source build (see README) |
 | 当前源码版本 | `0.25.0` |
 | 注册表发布 | 未发布 |
-| 发布状态 | source-only; source tag fortran/v0.25.0 |
-| 规范源码标签 | `fortran/v0.25.0`（暂存，尚未创建） |
+| 发布状态 | source-only; source tag fortran/v0.25.0 pushed; Source Release published |
+| 规范源码标签 | [`fortran/v0.25.0`](https://github.com/axisvela/praxo-core/tree/fortran/v0.25.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/fortran/) / [English](https://axisvela.github.io/praxo-core/languages/fortran/) |
